@@ -40,7 +40,7 @@ function updateDisplay(){
                 if (loginbutton ) {
                     loginbutton.addEventListener('click', function(){
                     cardbox.style.width = '490px';
-                    cardbox.style.height='72%';
+                    cardbox.style.height='70%';
                     timeoutsection.style.display='none';
                     nfcsection.style.display='flex';
                     loginbutton.style.minWidth=window.getComputedStyle(loginbutton).width;
