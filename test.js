@@ -39,8 +39,8 @@ function updateDisplay(){
                 }
                 if (loginbutton ) {
                     loginbutton.addEventListener('click', function(){
-                    cardbox.style.width = '490px';
-                    cardbox.style.height='70%';
+                    cardbox.style.width = '500px';
+                    cardbox.style.height='60%';
                     timeoutsection.style.display='none';
                     nfcsection.style.display='flex';
                     loginbutton.style.minWidth=window.getComputedStyle(loginbutton).width;
